@@ -3,6 +3,8 @@ String fuck(String x, String y){
 }
 
 void setup(){
-    println(fuck("100", "200"));
+    for(int i = 10; i > 5; i--){
+        println(i);
+    }
 }
 

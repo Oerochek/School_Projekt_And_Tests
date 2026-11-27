@@ -1,0 +1,213 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1048576 bytes for AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:44), pid=33236, tid=33480
+#
+# JRE version:  (17.0.8.1+1) (build )
+# Java VM: OpenJDK 64-Bit Server VM (17.0.8.1+1, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Djpackage.app-version=4.4.10 -Dcompose.application.resources.dir=C:\Program Files\Processing\app\resources -Dcompose.application.configure.swing.globals=true -Dprocessing.version=4.4.10 -Dprocessing.revision=1310 -Dprocessing.contributions.source=https://contributions.processing.org/contribs -Dprocessing.download.page=https://processing.org/download/ -Dprocessing.download.latest=https://processing.org/download/latest.txt -Dprocessing.tutorials=https://processing.org/tutorials/ -Dsun.java2d.metal=true -Dawt.useSystemAAFontSettings=on -Dskiko.library.path=C:\Program Files\Processing\app -Djpackage.app-path=C:\Program Files\Processing\Processing.exe processing.app.ProcessingKt --version
+
+Host: 13th Gen Intel(R) Core(TM) i5-13450HX, 16 cores, 23G,  Windows 11 , 64 bit Build 26100 (10.0.26100.9168)
+Time: Tue Sep 29 10:40:36 2026  Windows 11 , 64 bit Build 26100 (10.0.26100.9168) elapsed time: 1.490995 seconds (0d 0h 0m 1s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00000231c55d81d0):  JavaThread "Unknown thread" [_thread_in_vm, id=33480, stack(0x000000c6b1600000,0x000000c6b1700000)]
+
+Stack: [0x000000c6b1600000,0x000000c6b1700000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x678b0a]
+V  [jvm.dll+0x835e84]
+V  [jvm.dll+0x83762e]
+V  [jvm.dll+0x837c93]
+V  [jvm.dll+0x24746f]
+V  [jvm.dll+0xa697b]
+V  [jvm.dll+0x2d96d4]
+V  [jvm.dll+0x807efc]
+V  [jvm.dll+0x36bb21]
+V  [jvm.dll+0x7e733c]
+V  [jvm.dll+0x3ee4af]
+V  [jvm.dll+0x3f00c1]
+C  [jli.dll+0x528b]
+C  [ucrtbase.dll+0x2cd30]
+C  [KERNEL32.DLL+0x2ccb7]
+C  [ntdll.dll+0xaad6c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007fff714da018, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x00000231c55d81d0 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=33480, stack(0x000000c6b1600000,0x000000c6b1700000)]
+
+Threads with active compile tasks:
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000000000000, size: 0 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Empty>
+
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.093 Loaded shared library C:\Program Files\Processing\runtime\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff63c620000 - 0x00007ff63c698000 	C:\Program Files\Processing\Processing.exe
+0x00007ff87c960000 - 0x00007ff87cbc6000 	C:\Windows\SYSTEM32\ntdll.dll
+0x00007ff87bc40000 - 0x00007ff87bd09000 	C:\Windows\System32\KERNEL32.DLL
+0x00007ff87a0f0000 - 0x00007ff87a4ef000 	C:\Windows\System32\KERNELBASE.dll
+0x00007ff87b1a0000 - 0x00007ff87b366000 	C:\Windows\System32\USER32.dll
+0x00007ff87a500000 - 0x00007ff87a527000 	C:\Windows\System32\win32u.dll
+0x00007ff87c8f0000 - 0x00007ff87c91b000 	C:\Windows\System32\GDI32.dll
+0x00007ff879b70000 - 0x00007ff879c99000 	C:\Windows\System32\gdi32full.dll
+0x00007ff879ca0000 - 0x00007ff879d43000 	C:\Windows\System32\msvcp_win.dll
+0x00007ff87a530000 - 0x00007ff87a67c000 	C:\Windows\System32\ucrtbase.dll
+0x00007ff87b370000 - 0x00007ff87baf8000 	C:\Windows\System32\SHELL32.dll
+0x00007ff87c690000 - 0x00007ff87c6c2000 	C:\Windows\System32\IMM32.DLL
+0x00007ff87ac10000 - 0x00007ff87ad09000 	C:\Windows\System32\shcore.dll
+0x00007ff83d020000 - 0x00007ff83d037000 	C:\Program Files\Processing\runtime\bin\jli.dll
+0x00007ff859ea0000 - 0x00007ff85a131000 	C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8972_none_3e0da176e32f9d4b\COMCTL32.dll
+0x00007ff87bb90000 - 0x00007ff87bc39000 	C:\Windows\System32\msvcrt.dll
+0x00007ff83d000000 - 0x00007ff83d019000 	C:\Program Files\Processing\runtime\bin\VCRUNTIME140.dll
+0x00007ff874290000 - 0x00007ff87429c000 	C:\Program Files\Processing\runtime\bin\vcruntime140_1.dll
+0x00007ff83cf60000 - 0x00007ff83cff1000 	C:\Program Files\Processing\runtime\bin\msvcp140.dll
+0x00007fff709c0000 - 0x00007fff7160c000 	C:\Program Files\Processing\runtime\bin\server\jvm.dll
+0x00007ff87c570000 - 0x00007ff87c62c000 	C:\Windows\System32\ADVAPI32.dll
+0x00007ff87ad90000 - 0x00007ff87ae3a000 	C:\Windows\System32\sechost.dll
+0x00007ff87ae40000 - 0x00007ff87af58000 	C:\Windows\System32\RPCRT4.dll
+0x00007ff879810000 - 0x00007ff87986e000 	C:\Windows\SYSTEM32\POWRPROF.dll
+0x00007ff832ec0000 - 0x00007ff832eca000 	C:\Windows\SYSTEM32\WSOCK32.dll
+0x00007ff87be70000 - 0x00007ff87bef2000 	C:\Windows\System32\WS2_32.dll
+0x00007ff870040000 - 0x00007ff870076000 	C:\Windows\SYSTEM32\WINMM.dll
+0x00007ff871dc0000 - 0x00007ff871dcb000 	C:\Windows\SYSTEM32\VERSION.dll
+0x00007ff8797f0000 - 0x00007ff879805000 	C:\Windows\SYSTEM32\UMPDC.dll
+0x00007ff8787d0000 - 0x00007ff8787eb000 	C:\Windows\SYSTEM32\kernel.appcore.dll
+0x00007ff852870000 - 0x00007ff85287a000 	C:\Program Files\Processing\runtime\bin\jimage.dll
+0x00007ff877380000 - 0x00007ff8775c2000 	C:\Windows\SYSTEM32\DBGHELP.DLL
+0x00007ff87a780000 - 0x00007ff87ab05000 	C:\Windows\System32\combase.dll
+0x00007ff87a6a0000 - 0x00007ff87a779000 	C:\Windows\System32\OLEAUT32.dll
+0x00007ff853bf0000 - 0x00007ff853c2b000 	C:\Windows\SYSTEM32\dbgcore.DLL
+0x00007ff879de0000 - 0x00007ff879e8c000 	C:\Windows\System32\bcryptPrimitives.dll
+0x00007fff99e30000 - 0x00007fff99e55000 	C:\Program Files\Processing\runtime\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Processing;C:\Windows\SYSTEM32;C:\Program Files\Processing\runtime\bin;C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8972_none_3e0da176e32f9d4b;C:\Program Files\Processing\runtime\bin\server
+
+VM Arguments:
+jvm_args: -Djpackage.app-version=4.4.10 -Dcompose.application.resources.dir=C:\Program Files\Processing\app\resources -Dcompose.application.configure.swing.globals=true -Dprocessing.version=4.4.10 -Dprocessing.revision=1310 -Dprocessing.contributions.source=https://contributions.processing.org/contribs -Dprocessing.download.page=https://processing.org/download/ -Dprocessing.download.latest=https://processing.org/download/latest.txt -Dprocessing.tutorials=https://processing.org/tutorials/ -Dsun.java2d.metal=true -Dawt.useSystemAAFontSettings=on -Dskiko.library.path=C:\Program Files\Processing\app -Djpackage.app-path=C:\Program Files\Processing\Processing.exe 
+java_command: processing.app.ProcessingKt --version
+java_class_path (initial): C:\Program Files\Processing\app\app-4.4.10-1262a0c48e8033e574b2ba5d3bc7d8f3.jar;C:\Program Files\Processing\app\animation-core-desktop-1.7.1-87bb47dcf611207d17ac1fabc2155e1.jar;C:\Program Files\Processing\app\animation-desktop-1.7.1-405fd87261449d20aacb4543f98b26b.jar;C:\Program Files\Processing\app\annotation-jvm-1.8.0-3c74b73c0c75521f67964f11b28dec9.jar;C:\Program Files\Processing\app\annotations-23.0.0-8484cd17d040d837983323f760b2c660.jar;C:\Program Files\Processing\app\ant-1.10.14-263e0d844d0e4efa54440ec5ed6362a.jar;C:\Program Files\Processing\app\ant-launcher-1.10.14-e6c71b2f05383e1fb891e99f5267663.jar;C:\Program Files\Processing\app\antlr-2.7.7-f8f1352c52a4c6a50b59759651fc64.jar;C:\Program Files\Processing\app\antlr-runtime-3.5.3-b5cce1bb9c8190e2e641fc439daa.jar;C:\Program Files\Processing\app\antlr4-4.13.2-307387ba9ce03f1e566b5ce82a121a.jar;C:\Program Files\Processing\app\antlr4-runtime-4.13.2-eecf198f0cfff10f8bb82878b5ca41.jar;C:\Program Files\Processing\app\atomicfu-jvm-0.23.2-5e4f88ed1c37222d791f5dcadf481498.jar;C:\Program Files\Processing\app\classpath-explorer-1.0-caab34e762a7f05d30ac7d40af90b3ef.jar;C:\Program Files\Processing\app\clikt-jvm-56324132fdbcd27f903c16d7bcfa4b8.jar;C:\Program Files\Processing\app\clikt-mordant-jvm-3c28e5f442b1e2978ce8fbd2f56e541.jar;C:\Program Files\Processing\app\collection-jvm-1.4.0-3f0597ec99a52ecdbf6f3962c5dc77a.jar;C:\Program Files\Processing\app\colormath-jvm-6a279b2713acb5c7ffb5e683bf2841.jar;C:\Program Files\Processing\app\compottie-desktop-2.0.0-rc02-5f1edfd67e18f4319b4c781c2b3d1e4.jar;C:\Program Files\Processing\app\core-4.4.10-d48f8314f75d5f17da8c27e669f9ace.jar;C:\Program Files\Processing\app\core-common-2.2.0-2212d240dfe1e8a7598ee117ccc316d.jar;C:\Program Files\Processing\app\desktop-jvm-1.7.1-de424e1ca627c3ee7de0f1f65430b2c5.jar;C:\Program Files\Processing\app\flatlaf-2.4-6481e9fa65e13e28c37547e0fd1dc2.jar;C:\Program Files\Processing\app\foundation-desktop-1.7.1-2d7e40c714a890b0ea366
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 12                                        {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 13                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 4194304                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 402653184                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 6383730688                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 4194304                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 7602480                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122027880                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122027880                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 6383730688                             {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+PATH=C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\Git LFS;C:\Program Files\nodejs\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\anoni\AppData\Local\Microsoft\WindowsApps;C:\Users\anoni\Visual_studio\Microsoft VS Code\bin;C:\Users\anoni\AppData\Local\GitHubDesktop\bin;C:\Program Files\Processing\;C:\Jet brains things\JetBrains Rider 2025.3.0.3\bin;C:\Antigravity\bin;C:\Users\anoni\AppData\Local\Programs\Ollama;C:\Users\anoni\AppData\Roaming\npm;C:\Users\anoni\.dotnet\tools;C:\Users\anoni\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\anoni\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\anoni\AppData\Local\Python\bin;C:\Users\anoni\AppData\Local\Python\pythoncore-3.14-64\Scripts;C:\Program Files\Processing\app
+USERNAME=anoni
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 191 Stepping 2, GenuineIntel
+TMP=C:\Users\anoni\AppData\Local\Temp
+TEMP=C:\Users\anoni\AppData\Local\Temp
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.9168)
+OS uptime: 0 days 2:45 hours
+Hyper-V role detected
+
+CPU: total 16 (initial active 16) (8 cores per cpu, 2 threads per core) family 6 model 191 stepping 2 microcode 0x3e, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv
+Processor Information for all 16 processors :
+  Max Mhz: 2400, Current Mhz: 2400, Mhz Limit: 2400
+
+Memory: 4k page, system-wide physical 24351M (3916M free)
+TotalPageFile size 41825M (AvailPageFile size 61M)
+current process WorkingSet (physical memory assigned to process): 13M, peak: 13M
+current process commit charge ("private bytes"): 23M, peak: 24M
+
+vm_info: OpenJDK 64-Bit Server VM (17.0.8.1+1) for windows-amd64 JRE (17.0.8.1+1), built on Aug 23 2023 15:29:17 by "admin" with MS VC++ 16.7 (VS2019)
+
+END.
