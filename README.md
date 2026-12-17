@@ -1,15 +1,8 @@
-## School_Projekt_And_Tests
-Here is my tests files and some files what i need in school
-
-# How to commit files to git:
-   - Download a git desktop from they site: https://github.com/apps/desktop
-   - After installing log in in it by your github ac
-   - Conect git app to your workspase
-   - Open the project from git app
-   - Do something what you want to commit after
-   - Go to git app chose what your file, chose to what page you need to commit it.
-   - Press commit button in buttom of app
-        - EXAMPLES:
-            - [pyton_example.py][def]
+## Digitale trusler verdier og s[rbarheter
+   - I dagens verden er digitale trusler en av de største truslene mot alle deler av livene våre, og det er viktig å kunne beskytte oss mot dem, og for dette må vi ansette spesialister på cybersikkerhet.
+      - Her er noen eksempler på digitale trusler
+         - Phishing (nettpatrulje-svindel / falske henvendelser) - Angripere sender e-poster, SMS-er eller meldinger som ser ut som de kommer fra kjente aktører (som banker, posttjenester eller skoler/arbeidsplasser). Målet er å lure deg til å klikke på en falsk lenke og oppgi passord, bank-ID eller annen sensitiv informasjon.
+         - Ransomware (løsepengevirus) - En type skadevare som krypterer filene på en PC, server eller mobil slik at du ikke får åpnet dem. Angriperen krever deretter betaling (ofte i kryptovaluta) for å gi deg dekrypteringsnøkkelen, og truer noen ganger med å lekke dataene.
+         - DDoS-angrep (tjenestenektangrep) - En nettside eller nettjeneste overbelastes med enorme mengder trafikk fra mange enheter samtidig. Resultatet er at tjenesten blir treg eller utilgjengelig for vanlige brukere.
 
 [def]: https://github.com/Oerochek/School_Projekt_And_Tests/blob/main/pyton_example.py
